@@ -3,16 +3,16 @@
 May not be updated.
 ## Updated
 April 9th, 2018.
-## moderation
+## Utility
 - purge
 - mute
 - unmute
 - kick
 - ban (soon)
-## info
+## Information
 - help
 - userinfo
-## fun
+## Fun
 - 8ball
 - cookie
 - roll
